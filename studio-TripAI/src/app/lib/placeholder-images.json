@@ -1,0 +1,95 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "uttar-pradesh-taj",
+      "description": "The iconic Taj Mahal in Agra, a symbol of eternal love.",
+      "imageUrl": "https://picsum.photos/seed/tajmahal/600/400",
+      "imageHint": "taj mahal"
+    },
+    {
+      "id": "punjab-golden-temple",
+      "description": "The spiritual serenity of the Golden Temple in Amritsar.",
+      "imageUrl": "https://picsum.photos/seed/amritsar/600/400",
+      "imageHint": "golden temple"
+    },
+    {
+      "id": "bihar-mahabodhi",
+      "description": "Mahabodhi Temple in Bodh Gaya, where Buddha attained enlightenment.",
+      "imageUrl": "https://picsum.photos/seed/bodhgaya/600/400",
+      "imageHint": "mahabodhi temple"
+    },
+    {
+      "id": "jammu-kashmir-dal",
+      "description": "Shikara rides on the tranquil Dal Lake in Srinagar.",
+      "imageUrl": "https://picsum.photos/seed/dallake/600/400",
+      "imageHint": "dal lake"
+    },
+    {
+      "id": "himachal-pradesh-mountains",
+      "description": "Snow-capped peaks and pine forests of Manali.",
+      "imageUrl": "https://picsum.photos/seed/manali/600/400",
+      "imageHint": "himachal mountains"
+    },
+    {
+      "id": "kerala-backwaters",
+      "description": "Serene backwaters of Kerala with traditional houseboats.",
+      "imageUrl": "https://picsum.photos/seed/kerala/600/400",
+      "imageHint": "kerala backwaters"
+    },
+    {
+      "id": "rajasthan-palace",
+      "description": "The majestic City Palace of Jaipur, the Pink City.",
+      "imageUrl": "https://picsum.photos/seed/jaipur/600/400",
+      "imageHint": "jaipur palace"
+    },
+    {
+      "id": "goa-beach",
+      "description": "Pristine white sand beaches and vibrant sunset views in Goa.",
+      "imageUrl": "https://picsum.photos/seed/goabeach/600/400",
+      "imageHint": "goa beach"
+    },
+    {
+      "id": "ladakh-mountains",
+      "description": "The high-altitude cold desert and monasteries of Ladakh.",
+      "imageUrl": "https://picsum.photos/seed/ladakh/600/400",
+      "imageHint": "ladakh mountains"
+    },
+    {
+      "id": "sikkim-peaks",
+      "description": "The majestic Kanchenjunga views and rhododendron forests of Sikkim.",
+      "imageUrl": "https://picsum.photos/seed/sikkim/600/400",
+      "imageHint": "sikkim mountains"
+    },
+    {
+      "id": "meghalaya-roots",
+      "description": "Living Root Bridges in the lush forests of Cherrapunji.",
+      "imageUrl": "https://picsum.photos/seed/meghalaya/600/400",
+      "imageHint": "meghalaya roots"
+    },
+    {
+      "id": "india-holistic",
+      "description": "A holistic view of Indian spirituality and heritage.",
+      "imageUrl": "https://picsum.photos/seed/india-holistic/1200/800",
+      "imageHint": "india spirituality"
+    },
+    {
+      "id": "india-map",
+      "description": "An artistic map of India highlighting its geographical beauty.",
+      "imageUrl": "https://picsum.photos/seed/indiamap/800/800",
+      "imageHint": "india heritage map"
+    },
+    {
+      "id": "india-collage",
+      "description": "A collage of iconic Indian landmarks and heritage sites.",
+      "imageUrl": "https://picsum.photos/seed/indiacollage/1200/800",
+      "imageHint": "india landmarks collage"
+    },
+    {
+      "id": "hero-travel-mountain",
+      "description": "A majestic mountain landscape representing travel and exploration in India.",
+      "imageUrl": "https://picsum.photos/seed/starry-mountain-travel/800/800",
+      "imageHint": "mountain travel"
+    }
+  ]
+}

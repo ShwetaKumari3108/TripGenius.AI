@@ -1,0 +1,49 @@
+
+{
+  "entities": {
+    "Trip": {
+      "title": "Trip",
+      "description": "A travel itinerary for an Indian destination.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "tripName": { "type": "string" },
+        "destination": { "type": "string" },
+        "startDate": { "type": "string", "format": "date" },
+        "endDate": { "type": "string", "format": "date" },
+        "budget": { "type": "string" },
+        "interests": { "type": "string" },
+        "overview": { "type": "string" },
+        "days": { "type": "array" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "tripName", "destination", "days"]
+    },
+    "Expense": {
+      "title": "Expense",
+      "description": "An expense item for tracking trip costs.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "name": { "type": "string" },
+        "amount": { "type": "number" },
+        "category": { "type": "string", "enum": ["Accommodation", "Transportation", "Dining", "Activities", "Other"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "name", "amount", "category"]
+    }
+  },
+  "auth": {
+    "providers": ["google.com"]
+  },
+  "firestore": {
+    "/trips/{tripId}": {
+      "schema": { "$ref": "#/backend/entities/Trip" },
+      "description": "Collection of saved travel itineraries."
+    },
+    "/expenses/{expenseId}": {
+      "schema": { "$ref": "#/backend/entities/Expense" },
+      "description": "Collection of user-tracked expenses."
+    }
+  }
+}
